@@ -118,4 +118,4 @@ cardctl limit --income 75000 --credit-score 720 --format json | jq
 
 ## License
 
-MIT © Avatar Consulting
+Apache-2.0 © Avatar Consulting
